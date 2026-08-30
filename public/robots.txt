@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://le-terroir-bordelais.pages.dev/sitemap.xml
